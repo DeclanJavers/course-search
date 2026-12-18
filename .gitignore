@@ -1,0 +1,4 @@
+.venv/
+.github/modernize/
+.ipynb_checkpoints/
+__pycache__/
